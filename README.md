@@ -12,9 +12,6 @@ Tested it on the Attention Is All You Need paper. Asked it about BLEU scores, op
 
 ---
 
-## Demo
-
-![demo](assets/demo.gif)
 
 ---
 
