@@ -10,8 +10,6 @@ I got tired of Ctrl+F-ing through 30-page papers trying to find one specific num
 
 Tested it on the Attention Is All You Need paper. Asked it about BLEU scores, optimizer choices, attention head counts — all correct, all cited. Asked it about GPT-3 comparisons (which don't exist in that paper) — it correctly said it couldn't find it. That's when I knew the faithfulness guard was actually working.
 
----
-
 
 ---
 
